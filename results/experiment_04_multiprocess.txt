@@ -1,0 +1,343 @@
+========== TEST: 1 128 5 sequential 1 128 ==========
+=== Memory Workload Controller ===
+Controller PID: 2210
+Number of processes: 1
+Memory per process: 128 MiB
+Total requested memory: 128 MiB
+Duration: 5 seconds
+Access mode: sequential
+Stride: 1 pages
+Working set per process: 128 MiB
+[Controller] Worker 1 created. PID: 2211
+
+[Controller] All workers launched.
+=== Memory Workload Generator ===
+PID: 2211
+Memory: 128 MiB
+Duration: 5 seconds
+Mode: sequential
+Stride: 1 pages
+Working set: 128 MiB
+Page size: 4096 bytes
+Total pages: 32768
+Working pages: 32768
+
+Memory initialized successfully.
+Running workload...
+
+=== Experiment Results ===
+Elapsed time: 5.0000 seconds
+Total accesses: 330961920
+Accesses per second: 66192332.53
+Initialization minor faults: 32769
+Workload minor faults: 3
+Workload major faults: 0
+Peak RSS: 129.66 MiB
+Memory released successfully.
+[Controller] PID 2211 completed successfully.
+
+=== Controller Summary ===
+Workers created: 1
+Successful workers: 1
+Failed workers: 0
+Total requested memory: 128 MiB
+Controller finished.
+Exit code: 0
+
+========== TEST: 2 128 5 sequential 1 128 ==========
+=== Memory Workload Controller ===
+Controller PID: 2215
+Number of processes: 2
+Memory per process: 128 MiB
+Total requested memory: 256 MiB
+Duration: 5 seconds
+Access mode: sequential
+Stride: 1 pages
+Working set per process: 128 MiB
+[Controller] Worker 1 created. PID: 2216
+[Controller] Worker 2 created. PID: 2217
+
+[Controller] All workers launched.
+=== Memory Workload Generator ===
+PID: 2217
+Memory: 128 MiB
+Duration: 5 seconds
+Mode: sequential
+Stride: 1 pages
+Working set: 128 MiB
+Page size: 4096 bytes
+Total pages: 32768
+Working pages: 32768
+
+Memory initialized successfully.
+Running workload...
+=== Memory Workload Generator ===
+PID: 2216
+Memory: 128 MiB
+Duration: 5 seconds
+Mode: sequential
+Stride: 1 pages
+Working set: 128 MiB
+Page size: 4096 bytes
+Total pages: 32768
+Working pages: 32768
+
+Memory initialized successfully.
+Running workload...
+
+=== Experiment Results ===
+Elapsed time: 5.0000 seconds
+Total accesses: 165974016
+Accesses per second: 33194761.71
+Initialization minor faults: 32769
+Workload minor faults: 3
+Workload major faults: 0
+Peak RSS: 129.60 MiB
+Memory released successfully.
+
+=== Experiment Results ===
+Elapsed time: 5.0000 seconds
+Total accesses: 164091904
+Accesses per second: 32818287.77
+Initialization minor faults: 32769
+Workload minor faults: 3
+Workload major faults: 0
+Peak RSS: 129.66 MiB
+Memory released successfully.
+[Controller] PID 2216 completed successfully.
+[Controller] PID 2217 completed successfully.
+
+=== Controller Summary ===
+Workers created: 2
+Successful workers: 2
+Failed workers: 0
+Total requested memory: 256 MiB
+Controller finished.
+Exit code: 0
+
+========== TEST: 4 128 5 sequential 1 128 ==========
+=== Memory Workload Controller ===
+Controller PID: 2225
+Number of processes: 4
+Memory per process: 128 MiB
+Total requested memory: 512 MiB
+Duration: 5 seconds
+Access mode: sequential
+Stride: 1 pages
+Working set per process: 128 MiB
+[Controller] Worker 1 created. PID: 2226
+[Controller] Worker 2 created. PID: 2227
+[Controller] Worker 3 created. PID: 2228
+[Controller] Worker 4 created. PID: 2229
+
+[Controller] All workers launched.
+=== Memory Workload Generator ===
+PID: 2226
+Memory: 128 MiB
+Duration: 5 seconds
+Mode: sequential
+Stride: 1 pages
+Working set: 128 MiB
+Page size: 4096 bytes
+Total pages: 32768
+Working pages: 32768
+
+Memory initialized successfully.
+Running workload...
+=== Memory Workload Generator ===
+PID: 2229
+Memory: 128 MiB
+Duration: 5 seconds
+Mode: sequential
+Stride: 1 pages
+Working set: 128 MiB
+Page size: 4096 bytes
+Total pages: 32768
+Working pages: 32768
+
+Memory initialized successfully.
+Running workload...
+=== Memory Workload Generator ===
+PID: 2228
+Memory: 128 MiB
+Duration: 5 seconds
+Mode: sequential
+Stride: 1 pages
+Working set: 128 MiB
+Page size: 4096 bytes
+Total pages: 32768
+Working pages: 32768
+
+Memory initialized successfully.
+Running workload...
+=== Memory Workload Generator ===
+PID: 2227
+Memory: 128 MiB
+Duration: 5 seconds
+Mode: sequential
+Stride: 1 pages
+Working set: 128 MiB
+Page size: 4096 bytes
+Total pages: 32768
+Working pages: 32768
+
+Memory initialized successfully.
+Running workload...
+
+=== Experiment Results ===
+Elapsed time: 5.0005 seconds
+Total accesses: 73973760
+Accesses per second: 14793372.65
+Initialization minor faults: 32769
+Workload minor faults: 3
+Workload major faults: 0
+Peak RSS: 129.59 MiB
+Memory released successfully.
+
+=== Experiment Results ===
+Elapsed time: 5.0000 seconds
+Total accesses: 77190144
+Accesses per second: 15437952.99
+Initialization minor faults: 32769
+Workload minor faults: 3
+Workload major faults: 0
+Peak RSS: 129.60 MiB
+Memory released successfully.
+
+=== Experiment Results ===
+Elapsed time: 5.0000 seconds
+Total accesses: 76279808
+Accesses per second: 15255912.15
+Initialization minor faults: 32769
+Workload minor faults: 3
+Workload major faults: 0
+Peak RSS: 129.48 MiB
+Memory released successfully.
+
+=== Experiment Results ===
+Elapsed time: 5.0000 seconds
+Total accesses: 79392768
+Accesses per second: 15878519.50
+Initialization minor faults: 32769
+Workload minor faults: 3
+Workload major faults: 0
+Peak RSS: 129.60 MiB
+Memory released successfully.
+[Controller] PID 2226 completed successfully.
+[Controller] PID 2227 completed successfully.
+[Controller] PID 2228 completed successfully.
+[Controller] PID 2229 completed successfully.
+
+=== Controller Summary ===
+Workers created: 4
+Successful workers: 4
+Failed workers: 0
+Total requested memory: 512 MiB
+Controller finished.
+Exit code: 0
+
+========== TEST: 4 256 5 sequential 1 256 ==========
+Error: Total memory request is 1024 MiB.
+Maximum allowed memory is 512 MiB.
+Exit code: 1
+
+========== TEST: 10 32 5 sequential 1 32 ==========
+Error: Invalid arguments or safety limit exceeded.
+Exit code: 1
+
+========== TEST: 3 128 5 random 1 128 ==========
+=== Memory Workload Controller ===
+Controller PID: 2236
+Number of processes: 3
+Memory per process: 128 MiB
+Total requested memory: 384 MiB
+Duration: 5 seconds
+Access mode: random
+Stride: 1 pages
+Working set per process: 128 MiB
+[Controller] Worker 1 created. PID: 2237
+[Controller] Worker 2 created. PID: 2238
+[Controller] Worker 3 created. PID: 2239
+
+[Controller] All workers launched.
+=== Memory Workload Generator ===
+PID: 2237
+Memory: 128 MiB
+Duration: 5 seconds
+Mode: random
+Stride: 1 pages
+Working set: 128 MiB
+Page size: 4096 bytes
+Total pages: 32768
+Working pages: 32768
+
+Memory initialized successfully.
+Running workload...
+=== Memory Workload Generator ===
+PID: 2238
+Memory: 128 MiB
+Duration: 5 seconds
+Mode: random
+Stride: 1 pages
+Working set: 128 MiB
+Page size: 4096 bytes
+Total pages: 32768
+Working pages: 32768
+
+Memory initialized successfully.
+Running workload...
+=== Memory Workload Generator ===
+PID: 2239
+Memory: 128 MiB
+Duration: 5 seconds
+Mode: random
+Stride: 1 pages
+Working set: 128 MiB
+Page size: 4096 bytes
+Total pages: 32768
+Working pages: 32768
+
+Memory initialized successfully.
+Running workload...
+
+=== Experiment Results ===
+Elapsed time: 5.0003 seconds
+Total accesses: 16160768
+Accesses per second: 3231955.87
+Initialization minor faults: 32769
+Workload minor faults: 3
+Workload major faults: 0
+Peak RSS: 129.66 MiB
+Memory released successfully.
+
+=== Experiment Results ===
+Elapsed time: 5.0030 seconds
+Total accesses: 15931392
+Accesses per second: 3184382.01
+Initialization minor faults: 32769
+Workload minor faults: 3
+Workload major faults: 0
+Peak RSS: 129.66 MiB
+Memory released successfully.
+
+=== Experiment Results ===
+Elapsed time: 5.0002 seconds
+Total accesses: 16152576
+Accesses per second: 3230402.05
+Initialization minor faults: 32769
+Workload minor faults: 3
+Workload major faults: 0
+Peak RSS: 129.66 MiB
+Memory released successfully.
+[Controller] PID 2237 completed successfully.
+[Controller] PID 2238 completed successfully.
+[Controller] PID 2239 completed successfully.
+
+=== Controller Summary ===
+Workers created: 3
+Successful workers: 3
+Failed workers: 0
+Total requested memory: 384 MiB
+Controller finished.
+Exit code: 0
+

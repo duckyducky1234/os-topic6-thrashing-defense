@@ -1,0 +1,352 @@
+Collecting matplotlib==3.10.8 (from -r requirements.txt (line 1))
+  Downloading matplotlib-3.10.8-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (52 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 52.8/52.8 kB 4.7 MB/s eta 0:00:00
+Collecting contourpy>=1.0.1 (from matplotlib==3.10.8->-r requirements.txt (line 1))
+  Downloading contourpy-1.4.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+Collecting cycler>=0.10 (from matplotlib==3.10.8->-r requirements.txt (line 1))
+  Downloading cycler-0.12.1-py3-none-any.whl.metadata (3.8 kB)
+Collecting fonttools>=4.22.0 (from matplotlib==3.10.8->-r requirements.txt (line 1))
+  Downloading fonttools-4.69.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (147 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 147.7/147.7 kB 691.6 kB/s eta 0:00:00
+Collecting kiwisolver>=1.3.1 (from matplotlib==3.10.8->-r requirements.txt (line 1))
+  Downloading kiwisolver-1.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (5.2 kB)
+Collecting numpy>=1.23 (from matplotlib==3.10.8->-r requirements.txt (line 1))
+  Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting packaging>=20.0 (from matplotlib==3.10.8->-r requirements.txt (line 1))
+  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+Collecting pillow>=8 (from matplotlib==3.10.8->-r requirements.txt (line 1))
+  Downloading pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+Collecting pyparsing>=3 (from matplotlib==3.10.8->-r requirements.txt (line 1))
+  Downloading pyparsing-3.3.4-py3-none-any.whl.metadata (5.8 kB)
+Collecting python-dateutil>=2.7 (from matplotlib==3.10.8->-r requirements.txt (line 1))
+  Downloading python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Collecting tzdata (from python-dateutil>=2.7->matplotlib==3.10.8->-r requirements.txt (line 1))
+  Downloading tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Downloading matplotlib-3.10.8-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (8.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8.7/8.7 MB 18.9 MB/s eta 0:00:00
+Downloading contourpy-1.4.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (383 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 383.2/383.2 kB 31.3 MB/s eta 0:00:00
+Downloading cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Downloading fonttools-4.69.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (6.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.7/6.7 MB 21.3 MB/s eta 0:00:00
+Downloading kiwisolver-1.5.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.5 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.5/1.5 MB 12.5 MB/s eta 0:00:00
+Downloading numpy-2.5.5-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (15.7 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15.7/15.7 MB 10.7 MB/s eta 0:00:00
+Downloading packaging-26.4-py3-none-any.whl (140 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 140.0/140.0 kB 14.3 MB/s eta 0:00:00
+Downloading pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 21.2 MB/s eta 0:00:00
+Downloading pyparsing-3.3.4-py3-none-any.whl (124 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 124.8/124.8 kB 12.2 MB/s eta 0:00:00
+Downloading python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 92.9/92.9 kB 9.6 MB/s eta 0:00:00
+Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 348.2/348.2 kB 4.0 MB/s eta 0:00:00
+Installing collected packages: tzdata, pyparsing, pillow, packaging, numpy, kiwisolver, fonttools, cycler, python-dateutil, contourpy, matplotlib
+Successfully installed contourpy-1.4.0 cycler-0.12.1 fonttools-4.69.1 kiwisolver-1.5.1 matplotlib-3.10.8 numpy-2.5.5 packaging-26.4 pillow-13.0.0 pyparsing-3.3.4 python-dateutil-4.0.0 tzdata-2026.6
+make: Nothing to be done for 'build'.
+.venv/bin/python scripts/analyze_results.py 
+results/processed/20261222T113625Z-benchmark-8b0b8 {'TP': 9, 'TN': 24, 'FP': 0, 'FN': 0}
+.venv/bin/python scripts/plot_results.py 
+results/charts/20261222T113625Z-benchmark-8b0b8
+.venv/bin/python scripts/diagrams.py
+rm -f bin/workload bin/controller
+mkdir -p bin
+cc -std=c11 -O2 -Wall -Wextra -Wpedantic -Werror src/controller.c -o bin/controller
+mkdir -p bin
+cc -std=c11 -O2 -Wall -Wextra -Wpedantic -Werror src/workload.c -o bin/workload
+python3 tests/suite.py
+PASS counter deltas, PSI, missing values and resets
+PASS high memory, confirmation, hysteresis, mitigation and cooldown
+UNIT topic6-68abd0ef8792.service
+Running as unit: topic6-68abd0ef8792.service; invocation ID: 590ff14060e742be95479897b9b092d2
+LIMITS OK /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/topic6-68abd0ef8792.service {'memory.max': 671088640, 'memory.swap.max': 134217728, 'pids.max': 8}
+=== Memory Workload Controller ===
+Controller PID: 4726
+Number of processes: 2
+Memory per process: 32 MiB
+Total requested memory: 64 MiB
+Duration: 3 seconds
+Access mode: phased
+Stride: 1 pages
+Working set per process: 32 MiB
+[Controller] Worker 1 created. PID: 4727
+[Controller] Worker 2 created. PID: 4728
+
+[Controller] All workers launched.
+=== Memory Workload Generator ===
+PID: 4727
+Memory: 32 MiB
+Duration: 3 seconds
+Mode: phased
+Stride: 1 pages
+Working set: 32 MiB
+Page size: 4096 bytes
+Total pages: 8192
+Working pages: 8192
+
+Memory initialized successfully.
+Running workload...
+=== Memory Workload Generator ===
+PID: 4728
+Memory: 32 MiB
+Duration: 3 seconds
+Mode: phased
+Stride: 1 pages
+Working set: 32 MiB
+Page size: 4096 bytes
+Total pages: 8192
+Working pages: 8192
+
+Memory initialized successfully.
+Running workload...
+PHASE pid=4727 phase=1 name=Normal mode=sequential ws_pages=1024 ws_MiB=4.000 seconds=1.000000 accesses=12164352 rate=12164348.50 minor=0 major=0
+PHASE pid=4728 phase=1 name=Normal mode=sequential ws_pages=1024 ws_MiB=4.000 seconds=1.000000 accesses=12214272 rate=12214269.06 minor=0 major=0
+PHASE pid=4727 phase=2 name=Intensive mode=random ws_pages=8192 ws_MiB=32.000 seconds=1.000013 accesses=1518720 rate=1518699.92 minor=0 major=0
+PHASE pid=4728 phase=2 name=Intensive mode=random ws_pages=8192 ws_MiB=32.000 seconds=1.000011 accesses=1484416 rate=1484400.04 minor=0 major=0
+PHASE pid=4727 phase=3 name=Recovery mode=sequential ws_pages=1024 ws_MiB=4.000 seconds=1.000001 accesses=12319488 rate=12319473.16 minor=0 major=0
+
+=== Experiment Results ===
+Elapsed time: 3.0003 seconds
+Total accesses: 26002560
+Accesses per second: 8666718.37
+Initialization minor faults: 8194
+Workload minor faults: 5
+Workload major faults: 0
+Peak RSS: 33.56 MiB
+Memory released successfully.
+PHASE pid=4728 phase=3 name=Recovery mode=sequential ws_pages=1024 ws_MiB=4.000 seconds=1.000001 accesses=12723456 rate=12723443.56 minor=0 major=0
+
+=== Experiment Results ===
+Elapsed time: 3.0002 seconds
+Total accesses: 26422144
+Accesses per second: 8806673.72
+Initialization minor faults: 8193
+Workload minor faults: 7
+Workload major faults: 0
+Peak RSS: 33.64 MiB
+Memory released successfully.
+
+=== Controller Summary ===
+Workers created: 2
+Successful workers: 2
+Failed workers: 0
+Total requested memory: 64 MiB
+Controller finished.
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 3.549s
+CPU time consumed: 6.572s
+Memory peak: 768.0K
+Memory swap peak: 0B
+
+CLEANUP OK topic6-68abd0ef8792.service
+PASS 1: two workers, three phases each
+UNIT topic6-cd8d7a5e744a.service
+Running as unit: topic6-cd8d7a5e744a.service; invocation ID: fb294dd3aeaa4d5d851573ea866fd97a
+LIMITS OK /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/topic6-cd8d7a5e744a.service {'memory.max': 671088640, 'memory.swap.max': 134217728, 'pids.max': 8}
+Error: Total memory request is 1024 MiB.
+Maximum allowed memory is 512 MiB.
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 220ms
+CPU time consumed: 215ms
+Memory peak: 1.0M
+Memory swap peak: 0B
+
+CLEANUP OK topic6-cd8d7a5e744a.service
+PASS 2 rejected 4 256 3 sequential 1 128
+UNIT topic6-acc61fd1fc6c.service
+Running as unit: topic6-acc61fd1fc6c.service; invocation ID: 52bbe5dd11c34d4289059102f1b33cc7
+LIMITS OK /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/topic6-acc61fd1fc6c.service {'memory.max': 671088640, 'memory.swap.max': 134217728, 'pids.max': 8}
+Error: Invalid arguments or safety limit exceeded.
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 268ms
+CPU time consumed: 262ms
+Memory peak: 1.0M
+Memory swap peak: 0B
+
+CLEANUP OK topic6-acc61fd1fc6c.service
+PASS 3 rejected 5 16 3 sequential 1 16
+UNIT topic6-2f2c12e2dd38.service
+Running as unit: topic6-2f2c12e2dd38.service; invocation ID: b7dcbd685eab481f8119e3f5df477ff2
+LIMITS OK /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/topic6-2f2c12e2dd38.service {'memory.max': 671088640, 'memory.swap.max': 134217728, 'pids.max': 8}
+Error: Working set exceeds allocated memory.
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 243ms
+CPU time consumed: 240ms
+Memory peak: 768.0K
+Memory swap peak: 0B
+
+CLEANUP OK topic6-2f2c12e2dd38.service
+PASS 4 rejected 1 16 3 sequential 1 32
+UNIT topic6-defede00b814.service
+Running as unit: topic6-defede00b814.service; invocation ID: f19fdff9c13d4f50bf76357f546d06b4
+LIMITS OK /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/topic6-defede00b814.service {'memory.max': 671088640, 'memory.swap.max': 134217728, 'pids.max': 8}
+PROBE START
+Finished with result: timeout
+Main processes terminated with: code=killed/status=TERM
+Service runtime: 2.115s
+CPU time consumed: 218ms
+Memory peak: 7.2M
+Memory swap peak: 0B
+
+CLEANUP OK topic6-defede00b814.service
+PASS 5: systemd timeout
+UNIT topic6-f961597d4742.service
+SIGINT: stopping topic6-f961597d4742.service
+Running as unit: topic6-f961597d4742.service; invocation ID: 93fc84068f5f472993336b1525cdbfc5
+LIMITS OK /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/topic6-f961597d4742.service {'memory.max': 671088640, 'memory.swap.max': 134217728, 'pids.max': 8}
+=== Memory Workload Controller ===
+Controller PID: 4775
+Number of processes: 2
+Memory per process: 32 MiB
+Total requested memory: 64 MiB
+Duration: 10 seconds
+Access mode: sequential
+Stride: 1 pages
+Working set per process: 32 MiB
+[Controller] Worker 1 created. PID: 4776
+[Controller] Worker 2 created. PID: 4777
+
+[Controller] All workers launched.
+
+=== Controller Summary ===
+Workers created: 2
+Successful workers: 0
+Failed workers: 2
+Total requested memory: 64 MiB
+Controller finished.
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 115ms
+CPU time consumed: 132ms
+Memory peak: 38.0M
+Memory swap peak: 0B
+
+CLEANUP OK topic6-f961597d4742.service
+PASS 6: SIGINT and group cleanup
+STEP 8 PASS
+PASS Step 8 allocation, rejection, timeout and cleanup
+UNIT topic6-5e32d33c8d68.service
+Running as unit: topic6-5e32d33c8d68.service; invocation ID: 899eb98235a04c6fb9fb0be3ab286e98
+LIMITS OK /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/topic6-5e32d33c8d68.service {'memory.max': 671088640, 'memory.swap.max': 134217728, 'pids.max': 8}
+Error: Invalid arguments or safety limit exceeded.
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 86ms
+CPU time consumed: 80ms
+Memory peak: 256.0K
+Memory swap peak: 0B
+
+CLEANUP OK topic6-5e32d33c8d68.service
+PASS invalid memory
+UNIT topic6-aecf838532aa.service
+Running as unit: topic6-aecf838532aa.service; invocation ID: f34df95321db417c8fbbeadf7b2d7eb6
+LIMITS OK /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/topic6-aecf838532aa.service {'memory.max': 671088640, 'memory.swap.max': 134217728, 'pids.max': 8}
+Error: Stride exceeds working pages.
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 78ms
+CPU time consumed: 74ms
+Memory peak: 512.0K
+Memory swap peak: 0B
+
+CLEANUP OK topic6-aecf838532aa.service
+PASS invalid stride
+UNIT topic6-ed459e60b831.service
+Running as unit: topic6-ed459e60b831.service; invocation ID: 4f7ac821ef20409fa6081ee7629c2e8a
+LIMITS OK /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/topic6-ed459e60b831.service {'memory.max': 671088640, 'memory.swap.max': 134217728, 'pids.max': 8}
+Error: Invalid arguments or safety limit exceeded.
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 74ms
+CPU time consumed: 70ms
+Memory peak: 768.0K
+Memory swap peak: 0B
+
+CLEANUP OK topic6-ed459e60b831.service
+PASS invalid duration
+UNIT topic6-ab503023b8a2.service
+Running as unit: topic6-ab503023b8a2.service; invocation ID: b48b1625c49b410f89f9594a51092602
+LIMITS OK /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/topic6-ab503023b8a2.service {'memory.max': 671088640, 'memory.swap.max': 134217728, 'pids.max': 8}
+Error: Invalid access mode.
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 74ms
+CPU time consumed: 70ms
+Memory peak: 1.0M
+Memory swap peak: 0B
+
+CLEANUP OK topic6-ab503023b8a2.service
+PASS invalid mode
+UNIT topic6-582e2815dddd.service
+Running as unit: topic6-582e2815dddd.service; invocation ID: 32631f2bbdc541bd91534d5c2183f488
+LIMITS OK /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/topic6-582e2815dddd.service {'memory.max': 671088640, 'memory.swap.max': 134217728, 'pids.max': 8}
+Error: Working set exceeds allocated memory.
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 74ms
+CPU time consumed: 68ms
+Memory peak: 256.0K
+Memory swap peak: 0B
+
+CLEANUP OK topic6-582e2815dddd.service
+PASS invalid working set
+UNIT topic6-a7ba2af33fcf.service
+Running as unit: topic6-a7ba2af33fcf.service; invocation ID: e3cab303a57041fb9ba1e1087b0603e5
+LIMITS OK /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/topic6-a7ba2af33fcf.service {'memory.max': 671088640, 'memory.swap.max': 134217728, 'pids.max': 8}
+Error: Invalid arguments or safety limit exceeded.
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 74ms
+CPU time consumed: 70ms
+Memory peak: 1.0M
+Memory swap peak: 0B
+
+CLEANUP OK topic6-a7ba2af33fcf.service
+PASS invalid count
+UNIT topic6-f5bbd394fb3d.service
+Running as unit: topic6-f5bbd394fb3d.service; invocation ID: 31227159ecf04ac1b36d638ce0c3e287
+LIMITS OK /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/topic6-f5bbd394fb3d.service {'memory.max': 671088640, 'memory.swap.max': 134217728, 'pids.max': 8}
+Error: Total memory request is 516 MiB.
+Maximum allowed memory is 512 MiB.
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 73ms
+CPU time consumed: 69ms
+Memory peak: 768.0K
+Memory swap peak: 0B
+
+CLEANUP OK topic6-f5bbd394fb3d.service
+PASS over budget
+Running as unit: topic6-test-76d4cac468.service; invocation ID: f90995973a9c473d8214067660d709a6
+Worker 4822 failed, wait status 9
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 111ms
+CPU time consumed: 118ms
+Memory peak: 512.0K
+Memory swap peak: 0B
+PASS worker failure + no orphan/zombie
+Running as unit: topic6-test-80fcbb68a7.service; invocation ID: 63ea0580bf454be094d8ed755e9c25f7
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 101ms
+CPU time consumed: 107ms
+Memory peak: 1.0M
+Memory swap peak: 0B
+PASS controller interruption + no orphan/zombie
+Running as unit: topic6-test-3f0d53db0c.service; invocation ID: 673a743853b3481ba57cf4e6f042d35e
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 9.289s
+CPU time consumed: 2.347s
+Memory peak: 768.0K
+Memory swap peak: 0B
+PASS stopped worker timeout + no orphan/zombie
+SUITE PASS
+REBUILD_PASS

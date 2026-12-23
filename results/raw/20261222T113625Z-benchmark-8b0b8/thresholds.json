@@ -1,0 +1,13 @@
+{
+  "interval": 1.0,
+  "device": "sda",
+  "psi": 10,
+  "major": 10,
+  "fraction": 0.25,
+  "confirm": 2,
+  "quiet": 2,
+  "hold": 4,
+  "cooldown": 3,
+  "refault": 100,
+  "reference": 13866817.92550561
+}

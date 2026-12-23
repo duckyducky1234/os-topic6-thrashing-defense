@@ -1,0 +1,12 @@
+# Isolation and recovery
+
+Use the existing os-topic6-vm through a normal systemd login. Never run experiments on the desktop. Keep one campaign active. The benchmark runner takes an advisory user lock. Avoid concurrent legacy invocations. A hostname check prevents accidental use elsewhere and is not authentication.
+
+The sponsor process stays outside the systemd user unit. Before release, the Python entry point and supervisor both read memory.max, memory.swap.max and pids.max. The supervisor also verifies cpu.max. The 64 MiB memory ceiling and 128 MiB swap ceiling apply to the whole service. CPUQuota=100% permits one CPU equivalent. There are at most eight tasks and four workers, with aggregate experimental requests capped at 96 MiB. Trial runtimes are at most the requested duration plus nine seconds, with a two-second termination grace period. A worker has RLIMIT_AS of allocation plus 32 MiB and an alarm at duration plus five seconds. The controller has a second alarm at duration plus seven. KillMode=control-group also protects against an interrupted launcher.
+
+Before a run, require over 900 MiB available RAM, 512 MiB free swap and 1 GiB free disk. During execution the RAM floor is 640 MiB. A reserve violation, cgroup OOM indication, supervisor error or failed service aborts the series. Review meta.json and service.log. Each group must disappear or report populated 0. The legacy Step 8 regression uses its original 640 MiB, 128 MiB swap and eight tasks with a 40-second runtime ceiling, or two seconds for its timeout probe. It rejects excessive input before worker launch.
+
+To interrupt a foreground campaign press Ctrl+C. The supervisor stops only its named transient unit. If the supervisor itself is lost, wait for RuntimeMaxSec and inspect the unit value in that run's meta.json with systemctl --user status UNIT. If still active, use systemctl --user stop UNIT with that exact verified service name. Never kill by process name. Check free -m, swapon --show and the recorded cgroup before retrying. Do not change kernel settings, disable OOM or increase the cap to get a better graph.
+
+The original audit copy remains under backups/pre-audit-aeoxsxS3 on the VM. The cloud inventory listed a ready snapshot named os-topic6-clean. This work neither restored it nor verified its contents. Recovery of code should use a separate directory and comparison before any replacement.
+

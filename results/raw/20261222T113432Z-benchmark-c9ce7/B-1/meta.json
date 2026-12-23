@@ -1,0 +1,41 @@
+{
+  "unit": "topic6-e5d5a8abbc0c.service",
+  "args": [
+    "1",
+    "54",
+    "6",
+    "random",
+    "1",
+    "8"
+  ],
+  "limits": {
+    "memory.max": 67108864,
+    "memory.swap.max": 134217728,
+    "pids.max": 8
+  },
+  "runtime_s": 15,
+  "config": {
+    "interval": 1.0,
+    "device": "sda",
+    "psi": 10,
+    "major": 10,
+    "fraction": 0.25,
+    "confirm": 2,
+    "quiet": 2,
+    "hold": 4,
+    "cooldown": 3,
+    "reference": 14559109.047871169
+  },
+  "mitigation": false,
+  "disabled": false,
+  "os": "Ubuntu 24.04.5 LTS",
+  "kernel": "7.0.0-1021-gcp",
+  "page": 4096,
+  "seed": "42 + worker index",
+  "utc": "2026-12-22T11:35:03Z",
+  "cpu_max": "100000 100000",
+  "wall_s": 6.206511508999938,
+  "supervisor_cpu_s": 0.14303648700000005,
+  "cleanup": true,
+  "rc": 0
+}

@@ -1,0 +1,121 @@
+Running as unit: topic6-35d2473155ab.service; invocation ID: 0ed339d513af4c0d9b396ed8bfb1fbaf
+=== Memory Workload Controller ===
+Controller PID: 4368
+Number of processes: 4
+Memory per process: 20 MiB
+Total requested memory: 80 MiB
+Duration: 6 seconds
+Access mode: random
+Stride: 1 pages
+Working set per process: 20 MiB
+[Controller] Worker 1 created. PID: 4370
+[Controller] Worker 2 created. PID: 4371
+[Controller] Worker 3 created. PID: 4372
+[Controller] Worker 4 created. PID: 4373
+
+[Controller] All workers launched.
+=== Memory Workload Generator ===
+PID: 4373
+Memory: 20 MiB
+Duration: 6 seconds
+Mode: random
+Stride: 1 pages
+Working set: 20 MiB
+Page size: 4096 bytes
+Total pages: 5120
+Working pages: 5120
+
+Memory initialized successfully.
+Running workload...
+=== Memory Workload Generator ===
+PID: 4370
+Memory: 20 MiB
+Duration: 6 seconds
+Mode: random
+Stride: 1 pages
+Working set: 20 MiB
+Page size: 4096 bytes
+Total pages: 5120
+Working pages: 5120
+
+Memory initialized successfully.
+Running workload...
+=== Memory Workload Generator ===
+PID: 4372
+Memory: 20 MiB
+Duration: 6 seconds
+Mode: random
+Stride: 1 pages
+Working set: 20 MiB
+Page size: 4096 bytes
+Total pages: 5120
+Working pages: 5120
+
+Memory initialized successfully.
+Running workload...
+=== Memory Workload Generator ===
+PID: 4371
+Memory: 20 MiB
+Duration: 6 seconds
+Mode: random
+Stride: 1 pages
+Working set: 20 MiB
+Page size: 4096 bytes
+Total pages: 5120
+Working pages: 5120
+
+Memory initialized successfully.
+Running workload...
+
+=== Experiment Results ===
+Elapsed time: 6.0470 seconds
+Total accesses: 7448192
+Accesses per second: 1231719.75
+Initialization minor faults: 5121
+Workload minor faults: 1865
+Workload major faults: 2903
+Peak RSS: 21.55 MiB
+Memory released successfully.
+
+=== Experiment Results ===
+Elapsed time: 6.0550 seconds
+Total accesses: 13312
+Accesses per second: 2198.50
+Initialization minor faults: 5121
+Workload minor faults: 1032
+Workload major faults: 3647
+Peak RSS: 18.17 MiB
+Memory released successfully.
+
+=== Experiment Results ===
+Elapsed time: 6.0668 seconds
+Total accesses: 16768
+Accesses per second: 2763.88
+Initialization minor faults: 5121
+Workload minor faults: 1352
+Workload major faults: 3561
+Peak RSS: 17.92 MiB
+Memory released successfully.
+
+=== Experiment Results ===
+Elapsed time: 6.0709 seconds
+Total accesses: 13568
+Accesses per second: 2234.91
+Initialization minor faults: 5122
+Workload minor faults: 934
+Workload major faults: 3662
+Peak RSS: 17.17 MiB
+Memory released successfully.
+
+=== Controller Summary ===
+Workers created: 4
+Successful workers: 4
+Failed workers: 0
+Total requested memory: 80 MiB
+Controller finished.
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 6.674s
+CPU time consumed: 4.057s
+Memory peak: 512.0K
+Memory swap peak: 0B

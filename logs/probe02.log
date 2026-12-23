@@ -1,0 +1,300 @@
+mkdir -p bin
+cc -std=c11 -O2 -Wall -Wextra -Wpedantic -Werror src/controller.c -o bin/controller
+mkdir -p bin
+cc -std=c11 -O2 -Wall -Wextra -Wpedantic -Werror src/workload.c -o bin/workload
+python3 tests/suite.py
+PASS counter deltas, PSI, missing values and resets
+PASS high memory, confirmation, hysteresis, mitigation and cooldown
+UNIT topic6-04f39501bcb1.service
+Running as unit: topic6-04f39501bcb1.service; invocation ID: 818a07e4a0be45aebb16df420dc92515
+LIMITS OK /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/topic6-04f39501bcb1.service {'memory.max': 671088640, 'memory.swap.max': 134217728, 'pids.max': 8}
+=== Memory Workload Controller ===
+Controller PID: 3582
+Number of processes: 2
+Memory per process: 32 MiB
+Total requested memory: 64 MiB
+Duration: 3 seconds
+Access mode: phased
+Stride: 1 pages
+Working set per process: 32 MiB
+[Controller] Worker 1 created. PID: 3583
+[Controller] Worker 2 created. PID: 3584
+
+[Controller] All workers launched.
+=== Memory Workload Generator ===
+PID: 3584
+Memory: 32 MiB
+Duration: 3 seconds
+Mode: phased
+Stride: 1 pages
+Working set: 32 MiB
+Page size: 4096 bytes
+Total pages: 8192
+Working pages: 8192
+
+Memory initialized successfully.
+Running workload...
+=== Memory Workload Generator ===
+PID: 3583
+Memory: 32 MiB
+Duration: 3 seconds
+Mode: phased
+Stride: 1 pages
+Working set: 32 MiB
+Page size: 4096 bytes
+Total pages: 8192
+Working pages: 8192
+
+Memory initialized successfully.
+Running workload...
+PHASE pid=3584 phase=1 name=Normal mode=sequential ws_pages=1024 ws_MiB=4.000 seconds=1.000001 accesses=49447168 rate=49447105.70 minor=0 major=0
+PHASE pid=3583 phase=1 name=Normal mode=sequential ws_pages=1024 ws_MiB=4.000 seconds=1.000000 accesses=50807680 rate=50807665.47 minor=0 major=0
+PHASE pid=3584 phase=2 name=Intensive mode=random ws_pages=8192 ws_MiB=32.000 seconds=1.000008 accesses=6427136 rate=6427081.59 minor=0 major=0
+PHASE pid=3583 phase=2 name=Intensive mode=random ws_pages=8192 ws_MiB=32.000 seconds=1.000008 accesses=6473600 rate=6473545.90 minor=0 major=0
+PHASE pid=3584 phase=3 name=Recovery mode=sequential ws_pages=1024 ws_MiB=4.000 seconds=1.000002 accesses=49436800 rate=49436683.08 minor=0 major=0
+PHASE pid=3583 phase=3 name=Recovery mode=sequential ws_pages=1024 ws_MiB=4.000 seconds=1.000000 accesses=50981888 rate=50981870.62 minor=0 major=0
+
+=== Experiment Results ===
+Elapsed time: 3.0003 seconds
+Total accesses: 105311104
+Accesses per second: 35100197.48
+Initialization minor faults: 8193
+Workload minor faults: 5
+Workload major faults: 0
+Peak RSS: 33.67 MiB
+Memory released successfully.
+
+=== Experiment Results ===
+Elapsed time: 3.0001 seconds
+Total accesses: 108263168
+Accesses per second: 36086231.16
+Initialization minor faults: 8193
+Workload minor faults: 5
+Workload major faults: 0
+Peak RSS: 33.67 MiB
+Memory released successfully.
+
+=== Controller Summary ===
+Workers created: 2
+Successful workers: 2
+Failed workers: 0
+Total requested memory: 64 MiB
+Controller finished.
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 3.127s
+CPU time consumed: 6.155s
+Memory peak: 1.0M
+Memory swap peak: 0B
+
+CLEANUP OK topic6-04f39501bcb1.service
+PASS 1: two workers, three phases each
+UNIT topic6-ae209d7d71ad.service
+Running as unit: topic6-ae209d7d71ad.service; invocation ID: 1c66cb96d091496ba97f5c56bb481841
+LIMITS OK /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/topic6-ae209d7d71ad.service {'memory.max': 671088640, 'memory.swap.max': 134217728, 'pids.max': 8}
+Error: Total memory request is 1024 MiB.
+Maximum allowed memory is 512 MiB.
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 72ms
+CPU time consumed: 69ms
+Memory peak: 512.0K
+Memory swap peak: 0B
+
+CLEANUP OK topic6-ae209d7d71ad.service
+PASS 2 rejected 4 256 3 sequential 1 128
+UNIT topic6-259f99273370.service
+Running as unit: topic6-259f99273370.service; invocation ID: 13bc98757a6f42cf8d64d6f49b0022bb
+LIMITS OK /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/topic6-259f99273370.service {'memory.max': 671088640, 'memory.swap.max': 134217728, 'pids.max': 8}
+Error: Invalid arguments or safety limit exceeded.
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 74ms
+CPU time consumed: 70ms
+Memory peak: 1.0M
+Memory swap peak: 0B
+
+CLEANUP OK topic6-259f99273370.service
+PASS 3 rejected 5 16 3 sequential 1 16
+UNIT topic6-8409e887548f.service
+Running as unit: topic6-8409e887548f.service; invocation ID: 5a25ddc3af8b4b00a75274aceac0419e
+LIMITS OK /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/topic6-8409e887548f.service {'memory.max': 671088640, 'memory.swap.max': 134217728, 'pids.max': 8}
+Error: Working set exceeds allocated memory.
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 70ms
+CPU time consumed: 70ms
+Memory peak: 512.0K
+Memory swap peak: 0B
+
+CLEANUP OK topic6-8409e887548f.service
+PASS 4 rejected 1 16 3 sequential 1 32
+UNIT topic6-17dd057f13c9.service
+Running as unit: topic6-17dd057f13c9.service; invocation ID: 4e0fa4ff11154b0a9d8431790864df74
+LIMITS OK /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/topic6-17dd057f13c9.service {'memory.max': 671088640, 'memory.swap.max': 134217728, 'pids.max': 8}
+PROBE START
+Finished with result: timeout
+Main processes terminated with: code=killed/status=TERM
+Service runtime: 2.198s
+CPU time consumed: 68ms
+Memory peak: 7.3M
+Memory swap peak: 0B
+
+CLEANUP OK topic6-17dd057f13c9.service
+PASS 5: systemd timeout
+UNIT topic6-4c867d8e4fbe.service
+SIGINT: stopping topic6-4c867d8e4fbe.service
+Running as unit: topic6-4c867d8e4fbe.service; invocation ID: c2edef6f62bb4756baa336975634426a
+LIMITS OK /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/topic6-4c867d8e4fbe.service {'memory.max': 671088640, 'memory.swap.max': 134217728, 'pids.max': 8}
+=== Memory Workload Controller ===
+Controller PID: 3612
+Number of processes: 2
+Memory per process: 32 MiB
+Total requested memory: 64 MiB
+Duration: 10 seconds
+Access mode: sequential
+Stride: 1 pages
+Working set per process: 32 MiB
+[Controller] Worker 1 created. PID: 3613
+[Controller] Worker 2 created. PID: 3614
+
+[Controller] All workers launched.
+
+=== Controller Summary ===
+Workers created: 2
+Successful workers: 0
+Failed workers: 2
+Total requested memory: 64 MiB
+Controller finished.
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 118ms
+CPU time consumed: 132ms
+Memory peak: 37.8M
+Memory swap peak: 0B
+
+CLEANUP OK topic6-4c867d8e4fbe.service
+PASS 6: SIGINT and group cleanup
+STEP 8 PASS
+PASS Step 8 allocation, rejection, timeout and cleanup
+UNIT topic6-02b72d329a0a.service
+Running as unit: topic6-02b72d329a0a.service; invocation ID: a1c4db963086467cb5ba1a5bb105c4e5
+LIMITS OK /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/topic6-02b72d329a0a.service {'memory.max': 671088640, 'memory.swap.max': 134217728, 'pids.max': 8}
+Error: Invalid arguments or safety limit exceeded.
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 79ms
+CPU time consumed: 78ms
+Memory peak: 768.0K
+Memory swap peak: 0B
+
+CLEANUP OK topic6-02b72d329a0a.service
+PASS invalid memory
+UNIT topic6-6a3b1230e0b5.service
+Running as unit: topic6-6a3b1230e0b5.service; invocation ID: fbb4ff8aae0d4e5ea19e417f731d7fa4
+LIMITS OK /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/topic6-6a3b1230e0b5.service {'memory.max': 671088640, 'memory.swap.max': 134217728, 'pids.max': 8}
+Error: Stride exceeds working pages.
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 71ms
+CPU time consumed: 68ms
+Memory peak: 768.0K
+Memory swap peak: 0B
+
+CLEANUP OK topic6-6a3b1230e0b5.service
+PASS invalid stride
+UNIT topic6-c79713ac81d0.service
+Running as unit: topic6-c79713ac81d0.service; invocation ID: 47b7ce55f0f34e3399568a728c417d86
+LIMITS OK /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/topic6-c79713ac81d0.service {'memory.max': 671088640, 'memory.swap.max': 134217728, 'pids.max': 8}
+Error: Invalid arguments or safety limit exceeded.
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 73ms
+CPU time consumed: 69ms
+Memory peak: 768.0K
+Memory swap peak: 0B
+
+CLEANUP OK topic6-c79713ac81d0.service
+PASS invalid duration
+UNIT topic6-efad06c64479.service
+Running as unit: topic6-efad06c64479.service; invocation ID: 2932f2cc062f459db31283f8bce192a7
+LIMITS OK /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/topic6-efad06c64479.service {'memory.max': 671088640, 'memory.swap.max': 134217728, 'pids.max': 8}
+Error: Invalid access mode.
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 77ms
+CPU time consumed: 76ms
+Memory peak: 768.0K
+Memory swap peak: 0B
+
+CLEANUP OK topic6-efad06c64479.service
+PASS invalid mode
+UNIT topic6-92e2d1ab5223.service
+Running as unit: topic6-92e2d1ab5223.service; invocation ID: d4d8243d564847c0a61e7870345209c5
+LIMITS OK /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/topic6-92e2d1ab5223.service {'memory.max': 671088640, 'memory.swap.max': 134217728, 'pids.max': 8}
+Error: Working set exceeds allocated memory.
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 74ms
+CPU time consumed: 71ms
+Memory peak: 512.0K
+Memory swap peak: 0B
+
+CLEANUP OK topic6-92e2d1ab5223.service
+PASS invalid working set
+UNIT topic6-9c5c8e2f496f.service
+Running as unit: topic6-9c5c8e2f496f.service; invocation ID: 908b5cd58b584a1b8bca34219670904f
+LIMITS OK /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/topic6-9c5c8e2f496f.service {'memory.max': 671088640, 'memory.swap.max': 134217728, 'pids.max': 8}
+Error: Invalid arguments or safety limit exceeded.
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 75ms
+CPU time consumed: 71ms
+Memory peak: 768.0K
+Memory swap peak: 0B
+
+CLEANUP OK topic6-9c5c8e2f496f.service
+PASS invalid count
+UNIT topic6-82281f8e7d2b.service
+Running as unit: topic6-82281f8e7d2b.service; invocation ID: b50224855c114479aac073fb78039e10
+LIMITS OK /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/topic6-82281f8e7d2b.service {'memory.max': 671088640, 'memory.swap.max': 134217728, 'pids.max': 8}
+Error: Total memory request is 516 MiB.
+Maximum allowed memory is 512 MiB.
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 77ms
+CPU time consumed: 74ms
+Memory peak: 1.2M
+Memory swap peak: 0B
+
+CLEANUP OK topic6-82281f8e7d2b.service
+PASS over budget
+Running as unit: topic6-test-4dbf2ac940.service; invocation ID: e19af6c29b9e4f2c9df0703b992056d6
+Worker 3657 failed, wait status 9
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 116ms
+CPU time consumed: 120ms
+Memory peak: 768.0K
+Memory swap peak: 0B
+PASS worker failure + no orphan/zombie
+Running as unit: topic6-test-c92f4640c5.service; invocation ID: 89c4419d7fac4e8680238deb9cc13961
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 103ms
+CPU time consumed: 109ms
+Memory peak: 768.0K
+Memory swap peak: 0B
+PASS controller interruption + no orphan/zombie
+Running as unit: topic6-test-b82c015f87.service; invocation ID: cf85e6eb52304d1d8543610f4132d02b
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 9.104s
+CPU time consumed: 2.155s
+Memory peak: 512.0K
+Memory swap peak: 0B
+PASS stopped worker timeout + no orphan/zombie
+SUITE PASS
+python3 scripts/run_experiments.py probe
+results/raw/20261222T113416Z-probe-df47c
+calibration 7 samples peak major/s 0 ['NORMAL', 'NORMAL', 'NORMAL', 'NORMAL', 'NORMAL', 'NORMAL', 'NORMAL']

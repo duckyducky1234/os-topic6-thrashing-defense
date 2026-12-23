@@ -1,0 +1,73 @@
+Running as unit: topic6-a45a25c67891.service; invocation ID: 6609d1f9bcfa4a2db5a66f35114ba0e9
+=== Memory Workload Controller ===
+Controller PID: 4171
+Number of processes: 2
+Memory per process: 20 MiB
+Total requested memory: 40 MiB
+Duration: 6 seconds
+Access mode: random
+Stride: 1 pages
+Working set per process: 20 MiB
+[Controller] Worker 1 created. PID: 4172
+[Controller] Worker 2 created. PID: 4173
+
+[Controller] All workers launched.
+=== Memory Workload Generator ===
+PID: 4173
+Memory: 20 MiB
+Duration: 6 seconds
+Mode: random
+Stride: 1 pages
+Working set: 20 MiB
+Page size: 4096 bytes
+Total pages: 5120
+Working pages: 5120
+
+Memory initialized successfully.
+Running workload...
+=== Memory Workload Generator ===
+PID: 4172
+Memory: 20 MiB
+Duration: 6 seconds
+Mode: random
+Stride: 1 pages
+Working set: 20 MiB
+Page size: 4096 bytes
+Total pages: 5120
+Working pages: 5120
+
+Memory initialized successfully.
+Running workload...
+
+=== Experiment Results ===
+Elapsed time: 6.0092 seconds
+Total accesses: 15937024
+Accesses per second: 2652113.22
+Initialization minor faults: 5121
+Workload minor faults: 7
+Workload major faults: 0
+Peak RSS: 21.62 MiB
+Memory released successfully.
+
+=== Experiment Results ===
+Elapsed time: 6.0727 seconds
+Total accesses: 14634496
+Accesses per second: 2409877.96
+Initialization minor faults: 5121
+Workload minor faults: 6
+Workload major faults: 0
+Peak RSS: 21.70 MiB
+Memory released successfully.
+
+=== Controller Summary ===
+Workers created: 2
+Successful workers: 2
+Failed workers: 0
+Total requested memory: 40 MiB
+Controller finished.
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 6.247s
+CPU time consumed: 6.169s
+Memory peak: 768.0K
+Memory swap peak: 0B

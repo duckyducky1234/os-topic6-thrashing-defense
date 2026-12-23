@@ -1,0 +1,166 @@
+UNIT topic6-636548d9c237.service
+Running as unit: topic6-636548d9c237.service; invocation ID: f47180832d834c029cc22ae985ad94e6
+LIMITS OK /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/topic6-636548d9c237.service {'memory.max': 671088640, 'memory.swap.max': 134217728, 'pids.max': 8}
+=== Memory Workload Controller ===
+Controller PID: 3427
+Number of processes: 2
+Memory per process: 32 MiB
+Total requested memory: 64 MiB
+Duration: 3 seconds
+Access mode: phased
+Stride: 1 pages
+Working set per process: 32 MiB
+[Controller] Worker 1 created. PID: 3428
+[Controller] Worker 2 created. PID: 3429
+
+[Controller] All workers launched.
+=== Memory Workload Generator ===
+PID: 3429
+Memory: 32 MiB
+Duration: 3 seconds
+Mode: phased
+Stride: 1 pages
+Working set: 32 MiB
+Page size: 4096 bytes
+Total pages: 8192
+Working pages: 8192
+
+Memory initialized successfully.
+Running workload...
+=== Memory Workload Generator ===
+PID: 3428
+Memory: 32 MiB
+Duration: 3 seconds
+Mode: phased
+Stride: 1 pages
+Working set: 32 MiB
+Page size: 4096 bytes
+Total pages: 8192
+Working pages: 8192
+
+Memory initialized successfully.
+Running workload...
+PHASE pid=3429 phase=1 name=Normal mode=sequential ws_pages=1024 ws_MiB=4.000 seconds=1.000014 accesses=55929856 rate=55929046.71 minor=0 major=0
+PHASE pid=3428 phase=1 name=Normal mode=sequential ws_pages=1024 ws_MiB=4.000 seconds=1.000005 accesses=53526528 rate=53526253.30 minor=0 major=0
+PHASE pid=3429 phase=2 name=Intensive mode=random ws_pages=8192 ws_MiB=32.000 seconds=1.000037 accesses=6327296 rate=6327062.79 minor=0 major=0
+PHASE pid=3428 phase=2 name=Intensive mode=random ws_pages=8192 ws_MiB=32.000 seconds=1.000082 accesses=6025216 rate=6024721.70 minor=0 major=0
+PHASE pid=3429 phase=3 name=Recovery mode=sequential ws_pages=1024 ws_MiB=4.000 seconds=1.000009 accesses=57342976 rate=57342434.63 minor=0 major=0
+PHASE pid=3428 phase=3 name=Recovery mode=sequential ws_pages=1024 ws_MiB=4.000 seconds=1.000005 accesses=54936576 rate=54936296.76 minor=0 major=0
+
+=== Experiment Results ===
+Elapsed time: 3.0003 seconds
+Total accesses: 119600128
+Accesses per second: 39862512.57
+Initialization minor faults: 8193
+Workload minor faults: 4
+Workload major faults: 0
+Peak RSS: 33.73 MiB
+Memory released successfully.
+
+=== Experiment Results ===
+Elapsed time: 3.0003 seconds
+Total accesses: 114488320
+Accesses per second: 38159448.17
+Initialization minor faults: 8193
+Workload minor faults: 4
+Workload major faults: 0
+Peak RSS: 33.73 MiB
+Memory released successfully.
+[Controller] PID 3428 completed successfully.
+[Controller] PID 3429 completed successfully.
+
+=== Controller Summary ===
+Workers created: 2
+Successful workers: 2
+Failed workers: 0
+Total requested memory: 64 MiB
+Controller finished.
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 3.118s
+CPU time consumed: 6.137s
+Memory peak: 768.0K
+Memory swap peak: 0B
+
+CLEANUP OK topic6-636548d9c237.service
+PASS 1: two workers, three phases each
+UNIT topic6-f7398e338816.service
+Running as unit: topic6-f7398e338816.service; invocation ID: 03283dcd42a648c6b8069c8846365d52
+LIMITS OK /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/topic6-f7398e338816.service {'memory.max': 671088640, 'memory.swap.max': 134217728, 'pids.max': 8}
+Error: Total memory request is 1024 MiB.
+Maximum allowed memory is 512 MiB.
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 75ms
+CPU time consumed: 71ms
+Memory peak: 512.0K
+Memory swap peak: 0B
+
+CLEANUP OK topic6-f7398e338816.service
+PASS 2 rejected 4 256 3 sequential 1 128
+UNIT topic6-943cc16ddd78.service
+Running as unit: topic6-943cc16ddd78.service; invocation ID: b0c1669bcbd641729b81c00a228d0809
+LIMITS OK /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/topic6-943cc16ddd78.service {'memory.max': 671088640, 'memory.swap.max': 134217728, 'pids.max': 8}
+Error: Invalid arguments or safety limit exceeded.
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 72ms
+CPU time consumed: 72ms
+Memory peak: 512.0K
+Memory swap peak: 0B
+
+CLEANUP OK topic6-943cc16ddd78.service
+PASS 3 rejected 5 16 3 sequential 1 16
+UNIT topic6-a76988c57a8a.service
+Running as unit: topic6-a76988c57a8a.service; invocation ID: 0dab2f2716ce4a68bcdbde57293f0a06
+LIMITS OK /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/topic6-a76988c57a8a.service {'memory.max': 671088640, 'memory.swap.max': 134217728, 'pids.max': 8}
+Error: Working set exceeds allocated memory.
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 73ms
+CPU time consumed: 73ms
+Memory peak: 512.0K
+Memory swap peak: 0B
+
+CLEANUP OK topic6-a76988c57a8a.service
+PASS 4 rejected 1 16 3 sequential 1 32
+UNIT topic6-b240c9d214a1.service
+Running as unit: topic6-b240c9d214a1.service; invocation ID: 4775fb30117f42ba8261be5fc7da89ed
+LIMITS OK /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/topic6-b240c9d214a1.service {'memory.max': 671088640, 'memory.swap.max': 134217728, 'pids.max': 8}
+PROBE START
+Finished with result: timeout
+Main processes terminated with: code=killed/status=TERM
+Service runtime: 2.078s
+CPU time consumed: 69ms
+Memory peak: 7.3M
+Memory swap peak: 0B
+
+CLEANUP OK topic6-b240c9d214a1.service
+PASS 5: systemd timeout
+UNIT topic6-b9940f1faee0.service
+SIGINT: stopping topic6-b9940f1faee0.service
+Running as unit: topic6-b9940f1faee0.service; invocation ID: 8e09fc153e2b4caea1a06f4e809f387a
+LIMITS OK /sys/fs/cgroup/user.slice/user-1001.slice/user@1001.service/app.slice/topic6-b9940f1faee0.service {'memory.max': 671088640, 'memory.swap.max': 134217728, 'pids.max': 8}
+=== Memory Workload Controller ===
+Controller PID: 3455
+Number of processes: 2
+Memory per process: 32 MiB
+Total requested memory: 64 MiB
+Duration: 10 seconds
+Access mode: sequential
+Stride: 1 pages
+Working set per process: 32 MiB
+[Controller] Worker 1 created. PID: 3456
+[Controller] Worker 2 created. PID: 3457
+
+[Controller] All workers launched.
+Finished with result: success
+Main processes terminated with: code=killed/status=TERM
+Service runtime: 115ms
+CPU time consumed: 132ms
+Memory peak: 35.6M
+Memory swap peak: 0B
+
+CLEANUP OK topic6-b9940f1faee0.service
+PASS 6: SIGINT and group cleanup
+STEP 8 PASS

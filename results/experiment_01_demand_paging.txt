@@ -1,0 +1,19 @@
+PID: 1821
+Memory size: 64 MiB
+Page size: 4096 bytes
+Number of pages: 16384
+
+--- Before allocation ---
+Minor Page Faults: 116
+Major Page Faults: 0
+
+--- After allocation ---
+Minor Page Faults: 117
+Major Page Faults: 0
+
+--- After memory access ---
+Minor Page Faults: 16500
+Major Page Faults: 0
+
+Holding memory for 10 seconds...
+Memory released successfully.

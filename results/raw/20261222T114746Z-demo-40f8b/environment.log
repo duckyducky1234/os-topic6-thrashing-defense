@@ -1,0 +1,17 @@
+Linux 7.0.0-1021-gcp x86_64 GNU/Linux
+               total        used        free      shared  buff/cache   available
+Mem:         2007024      452364     1258464         980      455204     1554660
+Swap:        4194300          12     4194288
+NAME      TYPE SIZE USED PRIO
+/swapfile file   4G  12K   -1
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+Python 3.12.3
+60
+loop0  66.8M loop
+loop1 270.9M loop
+loop2  32.5M loop
+sda      25G disk

@@ -1,0 +1,19 @@
+results/raw/20261222T113432Z-benchmark-c9ce7
+calibration 7 samples peak major/s 0 ['NORMAL', 'NORMAL', 'NORMAL', 'NORMAL', 'NORMAL', 'NORMAL', 'NORMAL']
+ramp-48 5 samples peak major/s 0 ['NORMAL', 'NORMAL', 'NORMAL', 'NORMAL', 'NORMAL']
+ramp-64 5 samples peak major/s 1367 ['NORMAL', 'WARNING', 'THRASHING', 'THRASHING', 'THRASHING']
+ramp-72 5 samples peak major/s 1505 ['NORMAL', 'NORMAL', 'NORMAL', 'NORMAL', 'NORMAL']
+A-1 6 samples peak major/s 0 ['NORMAL', 'NORMAL', 'NORMAL', 'NORMAL', 'NORMAL', 'NORMAL']
+B-1 6 samples peak major/s 0 ['NORMAL', 'NORMAL', 'NORMAL', 'NORMAL', 'NORMAL', 'NORMAL']
+C-1 9 samples peak major/s 1494 ['NORMAL', 'NORMAL', 'NORMAL', 'NORMAL', 'NORMAL', 'NORMAL', 'NORMAL', 'NORMAL', 'NORMAL']
+C_defense-1 9 samples peak major/s 1495 ['NORMAL', 'NORMAL', 'NORMAL', 'NORMAL', 'NORMAL', 'NORMAL', 'NORMAL', 'NORMAL', 'NORMAL']
+Traceback (most recent call last):
+  File "/home/ducminhhuynh2006/os-topic6/scripts/run_experiments.py", line 68, in <module>
+    main()
+  File "/home/ducminhhuynh2006/os-topic6/scripts/run_experiments.py", line 62, in main
+    run(folder/f"{name}-{rep}",scenarios[name],cfg,name.endswith("_defense"),name=="Off")
+  File "/home/ducminhhuynh2006/os-topic6/scripts/monitor.py", line 143, in run
+    time.sleep(.04)
+  File "/home/ducminhhuynh2006/os-topic6/scripts/run_experiments.py", line 38, in stop
+    raise KeyboardInterrupt
+KeyboardInterrupt

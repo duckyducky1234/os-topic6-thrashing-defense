@@ -1,0 +1,49 @@
+Running as unit: topic6-d117308af33b.service; invocation ID: 12b1ceb82d204afc83d1a98590964b59
+=== Memory Workload Controller ===
+Controller PID: 3745
+Number of processes: 1
+Memory per process: 64 MiB
+Total requested memory: 64 MiB
+Duration: 5 seconds
+Access mode: random
+Stride: 1 pages
+Working set per process: 64 MiB
+[Controller] Worker 1 created. PID: 3746
+
+[Controller] All workers launched.
+=== Memory Workload Generator ===
+PID: 3746
+Memory: 64 MiB
+Duration: 5 seconds
+Mode: random
+Stride: 1 pages
+Working set: 64 MiB
+Page size: 4096 bytes
+Total pages: 16384
+Working pages: 16384
+
+Memory initialized successfully.
+Running workload...
+
+=== Experiment Results ===
+Elapsed time: 5.0136 seconds
+Total accesses: 426496
+Accesses per second: 85067.00
+Initialization minor faults: 16386
+Workload minor faults: 4785
+Workload major faults: 5936
+Peak RSS: 65.17 MiB
+Memory released successfully.
+
+=== Controller Summary ===
+Workers created: 1
+Successful workers: 1
+Failed workers: 0
+Total requested memory: 64 MiB
+Controller finished.
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 5.223s
+CPU time consumed: 952ms
+Memory peak: 768.0K
+Memory swap peak: 0B

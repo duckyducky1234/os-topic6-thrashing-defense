@@ -1,0 +1,8 @@
+/bin/
+/backups/
+/.venv/
+__pycache__/
+*.pyc
+*.tar.gz
+.env
+
